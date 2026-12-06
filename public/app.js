@@ -958,6 +958,7 @@
   let lessonsDrawn = false;
   function openRules() {
     openOverlay('#rules');
+    $('#rules .rules-card').scrollTop = 0;   // 전에 내려 읽던 자리가 남지 않게 — 맨 위(설명 영상 카드)부터
     if (lessonsDrawn) return;
     lessonsDrawn = true;
     const P = (seat, x, y, extra) => Object.assign({ key: seat + 'p', seat, x, y }, extra);
